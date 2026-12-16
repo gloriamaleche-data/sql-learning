@@ -1,4 +1,4 @@
-/* After defining our database schema and inserting values,
+ /* After defining our database schema and inserting values,
 we get into data anlaysis through QUERYING THE DATA using SELECT statements */
 USE cinema_analysis;
 -- 1. Return the title, genre, and release year of every movie --
